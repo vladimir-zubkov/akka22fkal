@@ -1,21 +1,22 @@
-# Vladimir Zubkov
-## Software Engineer & Technical Lead
+# Akshit Bhatia
+## AI Engineer
 
-I am a highly motivated software professional with extensive experience in **backend development**, **microservices architecture**, and building **scalable distributed systems**. My focus is on creating high-performance, resilient solutions that solve complex business challenges.
+Experienced **AI Engineer** based in Germany, passionate about building innovative solutions using **Generative AI**, **Large Language Models (LLMs)**, and **Agentic AI**.
 
 ### 🛠 Technical Expertise
-- **Languages:** Java, Python, C++, SQL.
-- **Frameworks & Technologies:** Spring Boot, Microservices, REST APIs, CI/CD Pipelines.
-- **Data & Infrastructure:** SQL/NoSQL Databases, AWS/Azure, Cloud-native applications.
-- **Methodologies:** Agile development, System Design, Scalable Architecture.
+- **AI & Machine Learning:** Generative AI, LLMs (Mistral, Llama), NLP, RAG, Agentic AI, Neural Network Optimization.
+- **Tools & Frameworks:** PyTorch, Python, LoRA, Tool Orchestration.
+- **Languages:** English (Full Professional), German (B1).
 
-### 🚀 Professional Focus
-- Designing and implementing scalable backend infrastructures.
-- Optimizing system performance and reliability.
-- Leading technical initiatives to deliver high-quality enterprise software.
+### 🚀 Key Projects
+- **MyAgenticAI:** Designed and implemented an Agentic AI application using LLMs and tool orchestration for safe decision-making.
+- **Joke Generator:** Fine-tuned Mistral 7B using LoRA and prompt engineering for context-aware humor generation.
+- **Neural Network Optimizer:** Implemented a multi-objective optimizer in PyTorch to reduce parameter convergence iterations.
 
-### 🎓 Background
-With a strong foundation in computational logic and engineering principles, I bridge the gap between complex mathematical models and practical software implementation.
+### 🎓 Education & Experience
+- **Current:** AI Engineer at **Kumo Clouds Solutions GmbH**.
+- **Master of Science** - Paderborn University (2024).
+- **Bachelor of Technology** - Guru Gobind Singh Indraprastha University (2015).
 
 ---
-📫 [LinkedIn](https://www.linkedin.com/in/vladimir-zubkov-6a2027101/)
+📫 [LinkedIn](https://www.linkedin.com/in/being-akshit-bhatia/)
